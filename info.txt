@@ -1,1 +1,13 @@
 Props are the inputs we can pass to a function
+When we want to pass props of datatype other than string, we can use {value}. This takes us to JavaScript mode.
+It is better to import static assets like images as "URL or variables" bcz relative paths do not work when the application is in production. Because the files are compressed during production and the relative paths are lost.
+
+Map method is used inside the components to iterate over an array of elements (data) and pass in the data to another component and return it. This is stored inside a JavaScript variable and we return the variable in the main component using JavaScript braces {}
+Note: Map is a JavaScript array method.
+
+id is used to identify a data element uniquely bcz it will be helpful while deleting it or creating it (may be)
+
+Passing every prop separately is difficult. We make it concise. We do it by making changes in the receving component and chaining the variable name like :
+props.entry.img.src
+
+In order to escape this chaining we can just use variable with spread operator while passing the data in the main component, like {...location}. This way we can just pass data as an array 

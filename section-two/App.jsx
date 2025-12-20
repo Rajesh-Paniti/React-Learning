@@ -1,17 +1,29 @@
 import Header from './components/Header.jsx'
 import Entry from './components/Entry.jsx'
 import Contact from './components/Contact.jsx'
+import Joke from './components/Joke.jsx'
+import mountain from '../public/Screenshot 2025-12-13 190146.png'
+import Map from './components/Map.jsx'
+import data from './data.js'
 
 const App = () => {
+  const entryElements = data.map(location =>{
+    return <Entry 
+      key = {location.id}
+      // entry = {location}
+      {...location}
+    />
+  });
   return (
     <>
-      {/* <Header/>
+      <Header/>
+      {/* 
       <Entry/>
       <Entry/>
       <Entry/>
       <Entry/>
       <Entry/><Entry/> */}
-      <div className="contacts">
+      {/* <div className="contacts">
         <Contact 
           img = '../src/animal-cute-eyes-617278.jpg'
           name = "Mr. Whiskerson"
@@ -36,7 +48,30 @@ const App = () => {
           phone = "(091) 555-1234 "
           email = "mr.whiskaz@catnap.meow"
         />
-      </div>
+      </div> */}
+      {/* <Joke 
+        setup = "Something"
+        punchLine = "Take this punch. Boom!!!"
+      />
+      <Joke 
+        setup = "Something"
+        punchLine = "Take this punch. Boom!!!"
+      />
+      <Joke 
+        setup = "Something"
+        punchLine = "Take this punch. Boom!!!"
+      />
+      <Joke 
+        setup = "Something"
+        punchLine = "Take this punch. Boom!!!"
+      />
+      <Joke 
+        setup = "Something"
+        punchLine = "Take this punch. Boom!!!"
+      /> */}
+      {entryElements}
+      {/* <Map/> */}
+
     </>
   )
 }
